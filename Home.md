@@ -1,1 +1,3 @@
-Welcome to the observe1.0 wiki!
+## Welcome to the observe1.0 wiki!
+
+***
